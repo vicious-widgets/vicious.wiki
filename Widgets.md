@@ -1,0 +1,3 @@
+Widget types:
+
+* [Battery](Battery)
